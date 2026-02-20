@@ -1,0 +1,100 @@
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+* {
+  @apply border-dark-border;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-dark-bg text-white antialiased;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-dark-surface;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-brand-700 rounded-full hover:bg-brand-600;
+}
+
+/* Selection */
+::selection {
+  @apply bg-brand-600 text-white;
+}
+
+/* Input styling */
+input, textarea, select {
+  @apply bg-dark-surface border border-dark-border rounded-lg px-4 py-2 text-white placeholder-gray-500 focus:outline-none focus:border-brand-500 focus:ring-1 focus:ring-brand-500 transition-all;
+}
+
+/* Button base */
+.btn {
+  @apply px-4 py-2 rounded-lg font-medium transition-all focus:outline-none;
+}
+
+.btn-primary {
+  @apply bg-gradient-brand text-white hover:opacity-90 active:scale-95;
+}
+
+.btn-secondary {
+  @apply bg-dark-surface border border-dark-border text-white hover:bg-dark-hover active:scale-95;
+}
+
+.btn-ghost {
+  @apply text-gray-300 hover:text-white hover:bg-dark-hover active:scale-95;
+}
+
+/* Badge styling */
+.badge {
+  @apply inline-flex items-center px-3 py-1 rounded-full text-sm font-medium;
+}
+
+.badge-success {
+  @apply bg-green-500/20 text-green-400;
+}
+
+.badge-warning {
+  @apply bg-yellow-500/20 text-yellow-400;
+}
+
+.badge-error {
+  @apply bg-red-500/20 text-red-400;
+}
+
+.badge-info {
+  @apply bg-blue-500/20 text-blue-400;
+}
+
+/* Card styling */
+.card {
+  @apply bg-dark-surface border border-dark-border rounded-xl p-6 transition-all hover:border-brand-600/50;
+}
+
+/* Table styling */
+.table-head {
+  @apply text-sm font-semibold text-gray-400 uppercase tracking-wide;
+}
+
+.table-row {
+  @apply border-b border-dark-border hover:bg-dark-hover/50 transition-colors;
+}
+
+.table-cell {
+  @apply px-6 py-4;
+}
+
+/* Glow effect */
+.glow {
+  @apply shadow-lg shadow-brand-600/20;
+}
